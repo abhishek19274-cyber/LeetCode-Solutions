@@ -7,7 +7,7 @@ public:
             adj[rd[0]].push_back({rd[1],rd[2]});
             adj[rd[1]].push_back({rd[0],rd[2]});
         }
-        set<pair<long,long>> s;
+        set<pair<long long ,long long>> s;
         vector<long> dist(n,LLONG_MAX),ways(n,0);
         dist[0] = 0;
         ways[0] = 1;
